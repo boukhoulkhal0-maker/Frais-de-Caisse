@@ -1,0 +1,45 @@
+# Flutter/Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Platform-specific
+android/.gradle/
+android/.kotlin/
+android/app/build/
+ios/Pods/
+ios/.symlinks/
+macos/Pods/
+linux/flutter/ephemeral/
+windows/flutter/ephemeral/
+
+# Build outputs
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+
+# Isar database
+*.isar
+*.isar.lock
+
+# Backups
+backups/
+
+# Node
+node_modules/
+package-lock.json
+package.json
+
+# OS files
+.DS_Store
+Thumbs.db
